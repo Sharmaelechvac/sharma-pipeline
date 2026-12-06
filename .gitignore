@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+private/
+secrets/
+*.enc.json
+data.json
+.DS_Store
